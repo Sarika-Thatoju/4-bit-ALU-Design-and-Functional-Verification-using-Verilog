@@ -34,14 +34,23 @@ The ALU supports eight operations:
 ## Simulation Output
 
 PASS: ADD
+
 PASS: ADD boundary
+
 PASS: SUB borrow indication
+
 PASS: AND
+
 PASS: OR
+
 PASS: XOR
+
 PASS: NOT A
+
 PASS: INCREMENT overflow
+
 PASS: DECREMENT underflow
+
 ALL ALU TESTS PASSED
 
 ## Verification
